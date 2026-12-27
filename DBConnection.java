@@ -11,7 +11,7 @@ public class DBConnection {
     private static final String USER = "root";
 
     // Replace this with your actual MySQL password
-    private static final String PASSWORD = "Gopik#246";
+    private static final String PASSWORD = "Your_MYSQL_Password";
 
     public static Connection getConnection() {
         Connection con = null;
