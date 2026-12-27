@@ -160,18 +160,6 @@ The following features can be considered for future development:
 7. **Cloud Backup:** Introduce secure cloud-based backup to protect financial records.
 8. **Enhanced Financial Insights:** Provide personalized insights to help users improve savings and manage expenses more effectively.
 
-## 9. Conclusion
-
-Finora aims to make personal financial management simpler, more organized, and efficient.
-
-By integrating income tracking, expense management, budgeting, savings goals, transaction history, and financial analysis into a single desktop application, Finora provides users with a centralized platform to manage their financial activities.
-
-The combination of Java Swing, Java application logic, JDBC, and MySQL provides a structured approach to desktop application development and relational database management.
-
-Ultimately, Finora helps users maintain better financial records, monitor their spending habits, and work towards their financial goals.
-
----
-
 ## 10. How to Run the Project
 
 ### Prerequisites
